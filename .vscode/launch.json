@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Vecino: iniciar servidor",
+      "request": "launch",
+      "mainClass": "co.vecino.App",
+      "args": "--abrir",
+      "cwd": "${workspaceFolder}",
+      "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Vecino: reiniciar datos de demostración",
+      "request": "launch",
+      "mainClass": "co.vecino.App",
+      "args": "--abrir --reiniciar",
+      "cwd": "${workspaceFolder}",
+      "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Vecino: pruebas de aceptación",
+      "request": "launch",
+      "mainClass": "co.vecino.PruebasVecino",
+      "cwd": "${workspaceFolder}",
+      "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8",
+      "console": "integratedTerminal"
+    }
+  ]
+}
